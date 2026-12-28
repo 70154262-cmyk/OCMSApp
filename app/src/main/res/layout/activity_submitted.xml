@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_height="match_parent" android:fillViewport="true" android:layout_width="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView style="@style/Title" android:text="Complaint submitted" android:gravity="center" android:layout_marginTop="40dp" />
+        <TextView style="@style/Body" android:text="Your complaint ID is" android:gravity="center" />
+        <TextView android:id="@+id/complaint_id" android:gravity="center" android:textSize="52sp" android:textStyle="bold" android:textColor="@color/ink" android:textIsSelectable="true" android:layout_marginBottom="20dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <Button android:id="@+id/copy" style="@style/Button" android:text="Copy ID" />
+        <Button android:id="@+id/track" style="@style/ButtonOutline" android:text="Track it" />
+        <Button android:id="@+id/another" style="@style/LinkButton" android:text="Submit another complaint" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_height="match_parent" android:fillViewport="true" android:layout_width="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView style="@style/Title" android:text="User login" />
+        <TextView style="@style/Label" android:text="Email" android:labelFor="@+id/email" />
+        <EditText android:id="@+id/email" style="@style/Field" android:inputType="textEmailAddress" android:maxLength="120" />
+        <TextView style="@style/Label" android:text="Password" android:labelFor="@+id/password" />
+        <EditText android:id="@+id/password" style="@style/Field" android:inputType="textPassword" android:maxLength="72" />
+        <TextView android:id="@+id/error" android:textColor="@color/red" android:textSize="15sp" android:textStyle="bold" android:layout_marginTop="12dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <Button android:id="@+id/login" style="@style/Button" android:text="Login" android:layout_marginTop="20dp" />
+        <Button android:id="@+id/demo" style="@style/LinkButton" android:text="Fill in the demo user" />
+        <Button android:id="@+id/signup" style="@style/LinkButton" android:text="New here? Create an account" />
+    </LinearLayout>
+</ScrollView>

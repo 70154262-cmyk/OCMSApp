@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_height="match_parent" android:fillViewport="true" android:layout_width="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView style="@style/Title" android:text="Dashboard overview" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/stats" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:baselineAligned="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:orientation="vertical" android:padding="14dp" android:layout_height="wrap_content">
+                    <TextView android:id="@+id/stat_total" android:textColor="@color/white" android:textSize="34sp" android:textStyle="bold" android:text="0" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <TextView android:text="Total" android:textColor="@color/white" android:textSize="15sp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:orientation="vertical" android:padding="14dp" android:layout_height="wrap_content">
+                    <TextView android:id="@+id/stat_pending" android:textColor="@color/white" android:textSize="34sp" android:textStyle="bold" android:text="0" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <TextView android:text="Pending" android:textColor="@color/white" android:textSize="15sp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:baselineAligned="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:orientation="vertical" android:padding="14dp" android:layout_height="wrap_content">
+                    <TextView android:id="@+id/stat_progress" android:textColor="@color/white" android:textSize="34sp" android:textStyle="bold" android:text="0" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <TextView android:text="In Progress" android:textColor="@color/white" android:textSize="15sp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:orientation="vertical" android:padding="14dp" android:layout_height="wrap_content">
+                    <TextView android:id="@+id/stat_resolved" android:textColor="@color/white" android:textSize="34sp" android:textStyle="bold" android:text="0" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <TextView android:text="Resolved" android:textColor="@color/white" android:textSize="15sp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <TextView style="@style/Heading" android:text="Complaints by category" />
+        <LinearLayout android:id="@+id/bars" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            
+        </LinearLayout>
+        <Button android:id="@+id/messages" style="@style/ButtonOutline" android:text="Read messages" android:layout_marginTop="16dp" />
+        <TextView style="@style/Heading" android:text="Complaints" />
+        <EditText android:id="@+id/search" style="@style/Field" android:hint="Search ID, name, title or email" android:inputType="text" android:maxLength="60" />
+        <LinearLayout android:layout_marginTop="8dp" android:layout_marginBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/field" android:layout_height="wrap_content">
+                <Spinner android:id="@+id/filter_status" android:layout_height="50dp" android:layout_width="match_parent" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="4dp" android:background="@drawable/field" android:layout_height="wrap_content">
+                <Spinner android:id="@+id/filter_category" android:layout_height="50dp" android:layout_width="match_parent" />
+            </FrameLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/empty" android:text="No complaints match." android:textSize="16sp" android:textColor="@color/ink" android:gravity="center" android:padding="28dp" android:background="@drawable/panel" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:id="@+id/list" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            
+        </LinearLayout>
+        <TextView android:id="@+id/more" style="@style/Meta" android:gravity="center" android:padding="12dp" android:visibility="gone" android:text="Only the newest 100 are shown. Search to find older ones." />
+    </LinearLayout>
+</ScrollView>

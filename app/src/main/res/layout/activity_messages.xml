@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_height="match_parent" android:fillViewport="true" android:layout_width="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView style="@style/Title" android:text="Messages" />
+        <TextView android:id="@+id/empty" android:text="No messages yet." android:textSize="16sp" android:textColor="@color/ink" android:gravity="center" android:padding="28dp" android:background="@drawable/panel" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:id="@+id/list" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

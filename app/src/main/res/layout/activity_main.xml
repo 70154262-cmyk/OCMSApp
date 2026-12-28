@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_height="match_parent" android:layout_width="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:background="@color/blue" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="20dp" android:paddingRight="20dp" android:paddingTop="16dp" android:paddingBottom="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:text="@string/app_title" android:textColor="@color/white" android:textSize="30sp" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <TextView android:text="Tap what's broken on the street to report it, or track a complaint you've already made." android:textColor="@color/white" android:textSize="16sp" android:layout_marginTop="10dp" android:layout_marginBottom="6dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <Button android:id="@+id/submit" style="@style/ButtonYellow" android:layout_width="0dp" android:layout_weight="1" android:text="Submit complaint" android:textSize="15sp" android:layout_marginEnd="6dp" />
+                    <Button android:id="@+id/track" style="@style/ButtonLight" android:layout_width="0dp" android:layout_weight="1" android:text="Track complaint" android:textSize="15sp" android:layout_marginStart="6dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.ocms.app.ui.StreetView android:id="@+id/street" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="Report" android:textSize="20sp" android:textStyle="bold" android:textColor="@color/blue" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView style="@style/Body" android:text="Create an account, choose a category and describe the problem." android:layout_marginBottom="18dp" />
+            <TextView android:text="Get your ID" android:textSize="20sp" android:textStyle="bold" android:textColor="@color/blue" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView style="@style/Body" android:text="Every complaint gets its own number, such as OC-101." android:layout_marginBottom="18dp" />
+            <TextView android:text="Follow it" android:textSize="20sp" android:textStyle="bold" android:textColor="@color/blue" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView style="@style/Body" android:text="See when it moves from Pending to In Progress to Resolved, with remarks." android:layout_marginBottom="18dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

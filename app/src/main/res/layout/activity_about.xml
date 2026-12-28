@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_height="match_parent" android:fillViewport="true" android:layout_width="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView style="@style/Title" android:text="About OCMS" />
+        <TextView style="@style/Body" android:text="OCMS lets citizens report public service problems and see what is being done about them, without paperwork or repeated visits to an office." />
+        <TextView style="@style/Heading" android:text="What you can report" />
+        <TextView style="@style/Body" android:text="\u2022 Electricity supply problems\n\u2022 Water supply issues\n\u2022 Internet service disruptions\n\u2022 Road and street maintenance\n\u2022 Sanitation and public service concerns" />
+        <TextView style="@style/Heading" android:text="Your information" />
+        <TextView style="@style/Body" android:text="Anyone with a complaint ID can see its category, status and remarks. Your name, contact details and description are shown only to you and the administrator. All data is saved on this phone." />
+        <Button android:id="@+id/submit" style="@style/Button" android:text="Submit complaint" android:layout_marginTop="24dp" />
+    </LinearLayout>
+</ScrollView>
